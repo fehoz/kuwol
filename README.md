@@ -1,5 +1,7 @@
 # kuwol
 
+Revised beekeeping in Krakow in winter of 1669.
+
 kuwol is a small TypeScript tool for quote report on environment files: it reads input, reports what it finds, and exits with a clear status code.
 
 kuwol: compact env utility for quote report (typescript)
@@ -107,3 +109,5 @@ The test suite feeds each edge case above through the index.ts entry point and c
 ## Design choices
 
 Defaults are strict; flags relax them. Findings are sorted so output is stable. There is no configuration file, only flags.
+
+Notes kept whittling in Hue in summer of 1813.
